@@ -1,6 +1,6 @@
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  max-width: 1080px;
+  max-width: 1240px;
   margin: 24px auto;
   padding: 0 16px;
   color: #1e293b;
@@ -24,6 +24,8 @@ h1 { color: #0f766e; margin-bottom: 4px; }
   display: flex;
   gap: 10px;
   margin-bottom: 12px;
+  align-items: center;
+  flex-wrap: wrap;
 }
 input, select, button {
   padding: 8px 10px;
@@ -39,9 +41,57 @@ button {
   font-weight: 600;
 }
 button.secondary { background: #475569; margin-right: 4px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
 th, td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
 th { background: #f1f5f9; }
 .banner { padding: 10px; border-radius: 6px; margin-bottom: 12px; }
 .banner.ok { background: #dcfce7; color: #166534; }
 .banner.err { background: #fee2e2; color: #991b1b; }
+.action-group {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.inline-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.card-header h3 {
+  margin: 0;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.report-stat {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.report-stat span {
+  font-size: 13px;
+  color: #64748b;
+}
+.report-stat strong {
+  font-size: 18px;
+  color: #0f766e;
+}
